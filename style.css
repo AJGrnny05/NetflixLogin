@@ -1,0 +1,87 @@
+body{
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  background-color: #141414;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container{
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    max-width: 400px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.logo-container img{
+    width: 200px;
+    margin-bottom: 20px;
+}
+h1{
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+input[type="text"],
+input[type="password"]{
+  width: 100%;
+  padding: 12px;
+  border: none;
+  font-size: 18px;
+  border-bottom: 2px solid #157c00;
+}
+
+button[type="submit"]{
+  width: 100%;
+ border: none;
+ background-color: #1dac00;
+ color: #fff;
+ border-radius: 18px;
+ cursor: grab;
+ font-size: 18px;
+ margin-top: 20px;
+ transition: background-color 0.3s ease;
+}
+button[type="submit"]:hover{
+   background-color: #157c00;
+}
+
+.remember-forgot{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.remember-forgot label{
+  display: flex;
+  align-items: center;
+}
+
+.remember-forgot input{
+  margin-top: 5px;
+}
+
+.signup-now{
+  margin-right:18px;
+}
+
+.signup-now a{
+  color: #1dac00;
+  text-decoration: none;
+}
+
+#success-message{
+  display: none;
+  color: #2ecc71;
+  font-size: 18px;
+  margin-top: 20px;
+}
